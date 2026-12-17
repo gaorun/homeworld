@@ -1,0 +1,19 @@
+# 依赖与构建产物
+node_modules/
+dist/
+target/
+*.exe
+*.test
+*.out
+
+# 本地环境
+.env
+.env.*
+!.env.example
+
+# 系统与编辑器
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.log

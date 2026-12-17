@@ -1,0 +1,16 @@
+{
+  "name": "@homeworld/hello-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "hello": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "node src/index.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@homeworld/greeting": "workspace:*"
+  }
+}
